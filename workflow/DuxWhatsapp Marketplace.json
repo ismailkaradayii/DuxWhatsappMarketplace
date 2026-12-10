@@ -1297,7 +1297,7 @@
     {
       "parameters": {
         "operation": "executeQuery",
-        "query": "SELECT whatsapp_number, current_step, category, title, description, contact_info, location, status\nFROM conversations\nWHERE whatsapp_number = '905338369108';",
+        "query": "SELECT whatsapp_number, current_step, category, title, description, contact_info, location, status\nFROM conversations\nWHERE 1 = 0;",
         "options": {}
       },
       "type": "n8n-nodes-base.mySql",
@@ -1360,7 +1360,7 @@
     {
       "parameters": {
         "operation": "executeQuery",
-        "query": "UPDATE conversations\nSET \n  category = NULL,\n  title = NULL,\n  description = NULL,\n  contact_info = NULL,\n  location = NULL,\n  current_step = 'start',\n  status = 'active'\nWHERE whatsapp_number = '905338369108';",
+        "query": "UPDATE conversations\nSET \n  category = NULL,\n  title = NULL,\n  description = NULL,\n  contact_info = NULL,\n  location = NULL,\n  current_step = 'start',\n  status = 'active'\nWHERE 1 = 0;",
         "options": {}
       },
       "type": "n8n-nodes-base.mySql",
